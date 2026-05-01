@@ -1,3 +1,4 @@
 # Activity Log
 
 - [2026-05-01T22:15:11Z] docs: improve inline documentation
+- [2026-05-01T12:02:46Z] docs: update README with usage examples
